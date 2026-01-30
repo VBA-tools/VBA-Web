@@ -14,6 +14,19 @@ Getting started
 - To install/upgrade in an existing file, use `VBA-Web - Installer.xlsm`
 - To start from scratch in Excel, `VBA-Web - Blank.xlsm` has everything setup and ready to go
 
+**For Mac Users:**
+
+If you are using Office for Mac 2016 or later, please run:
+
+```sh
+# Run this script to copy AppleScript file
+chmod +x manageAppleScript.sh
+# Follow the instruction to select desired application
+./manageAppleScript.sh
+```
+
+**before** you use `VBA-Web - Installer.xlsm` to install `VBA-Web`
+
 For more details see the [Wiki](https://github.com/VBA-tools/VBA-Web/wiki)
 
 Upgrading
