@@ -946,8 +946,8 @@ Public Function UrlEncode(Text As Variant, _
                         web_Result(web_i) = "%" & VBA.Hex(web_CharCode)
                     End If
 
-                Case 35, 45, 46, 47, 60, 62, 63, 91, 93, 94, 95, 96, 123, 124, 125
-                    ' "#" / "-" / "." / "/" / "<" / ">" / "?" / "[" / "]" / "^" / "_" / "`" / "{" / "|" / "}"
+                Case 35, 47, 60, 62, 63, 91, 93, 94, 96, 123, 124, 125
+                    ' "#" / "/" / "<" / ">" / "?" / "[" / "]" / "^" / "`" / "{" / "|" / "}"
                     ' CookieUrlEncoding -> Unencoded
                     ' Else -> Percent-encoded
                     If EncodingMode = UrlEncodingMode.CookieUrlEncoding Then
